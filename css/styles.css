@@ -1,0 +1,99 @@
+.sub-header {
+  background-color: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 8px 12px;
+}
+
+header {
+  background-color: grey;
+  color: #fff;
+  padding: 12px 24px;
+  height: 60px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+p {
+  margin: 100px 0px;
+}
+
+.circle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  background-color: violet;
+}
+
+.cards {
+  width: 400px;
+  height: 400px;
+  background-color: red;
+  margin: 25px auto;
+  position: relative;
+}
+
+/* .box {
+  width: 150px;
+  height: 150px;
+  background-color: green;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+} */
+
+.wrapper {
+  background-color: green;
+  width: 300px;
+  height: 300px;
+  position: relative;
+}
+
+.card {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+}
+
+.card-1 {
+  background-color: red;
+  left: 50px;
+  top: 50px;
+  z-index: 5;
+}
+
+.card-2 {
+  background-color: blue;
+  top: 75px;
+  left: 75px;
+  z-index: 10;
+}
+
+.card-3 {
+  background-color: yellow;
+  top: 100px;
+  left: 100px;
+  z-index: 7;
+}
+
+.img-wrapper {
+  display: inline-block;
+  border-radius: 12px;
+  position: relative;
+}
+
+.img-wrapper img {
+  border-radius: 12px;
+}
+
+.title {
+  position: absolute;
+  top: 15px;
+  left: 12px;
+  color: #fff;
+}
